@@ -1,6 +1,8 @@
 # B - 编译时ECS架构实现
 
-> 注意：本文档为Qwen AI模型根据Mindustry源码分析生成的ECS架构说明文档，非原作者内容。
+::: danger 存档：AI 初稿，未校对
+本文由 Qwen 生成，仅作对照材料保留，结论请以源码为准。正式正文见 [编译期 ECS 架构](./B-compiletime-ecs.md)。
+:::
 
 ## 简介
 

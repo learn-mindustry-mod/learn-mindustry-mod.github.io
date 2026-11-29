@@ -1,7 +1,7 @@
 # 前言
 
-::: danger
-此页面为 Gemini-3.1-pro-preview 和 GPT-5.3-codex 生成，未来会由人工手动扩充和润色
+::: danger 存档：AI 初稿，未校对
+本目录下的三套 JSON 教程均为 AI 生成，仅作对照参考；正式正文将由作者重写。字段名、默认值与行为请以游戏源码为准。
 :::
 
 自从Mindustry在v98添加模组系统以来，已经整整六年过去了。六年了，在这样漫长而短暂的六年中，我们一直在原地打转，严重依赖口耳相传，从来没有形成有体系的教程系统。
@@ -32,6 +32,12 @@
 - **0x0A** Java语法初步、`ContentParser`的解析
 - **0x0B** 原版所有类型和字段表（翻译版）
 - **0x0C** 过渡到Javascript/Java
+
+## 三套 AI 初稿
+
+- [GPT 版](./json_0_gpt/index.md)
+- [Gemini 版](./json_1_gemini/index.md)
+- [DeepSeek 版](./json-5-deepseek/index.md)
 
 ## 联系方式
 

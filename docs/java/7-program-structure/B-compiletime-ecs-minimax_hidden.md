@@ -1,7 +1,7 @@
 # 编译期 ECS 架构
 
-::: warning
-此页面为 MiniMax-M2.1 生成，未来会由人工手动扩充和润色
+::: danger 存档：AI 初稿，未校对
+本文由 MiniMax-M2.1 生成，仅作对照材料保留，结论请以源码为准。正式正文见 [编译期 ECS 架构](./B-compiletime-ecs.md)。
 :::
 
 

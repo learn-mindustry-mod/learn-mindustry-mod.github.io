@@ -14,16 +14,20 @@ const viteConfig: UserConfig = {
 
   title: "LearnMindustryMod",
   description: "Mindustry Mod 百科全书",
+  lang: "zh-CN",
 
   srcDir: "docs",
   lastUpdated: true,
+  sitemap: {
+    hostname: "https://learn-mindustry-mod.github.io",
+  },
 
   rewrites: {
     "java/0-introduction/index.md": "java/index.md",
   },
 
   head: [
-    ["link", {"rel": "icon", herf: "/favicon.ico"}]
+    ["link", { rel: "icon", href: "/favicon.ico" }]
   ],
   
 
