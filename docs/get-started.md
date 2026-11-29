@@ -19,8 +19,7 @@
 - Java：介绍Java/Kotlin环境配置、内容及机制创建、游戏底层概念、渲染与图形学底层、排错等内容，由硫缺铅、Novarc、E.B.Wilson参与编写；
 - Javascript：介绍Javascript模组的一般开发方法，由Miner、Pardon参与编写；
 - Json：介绍Json模组的几乎全部内容，目前大部分是由AI编写的，可以在三个版本中相互参考；
-- 贴图：介绍贴图的绘制方法，由喵子编写；
-- Vibe：介绍Vibe Coding在模组制作中的应用，由lldd编写。
+- 贴图：介绍贴图的绘制方法，由喵子编写。
 
 ## 阅读方式
 

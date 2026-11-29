@@ -32,6 +32,13 @@ const viteConfig: UserConfig = {
   
 
   themeConfig: {
+    notFound: {
+      code: "404",
+      title: "页面不存在",
+      quote: "你访问的地址可能已经被移动、改名，或者还没有写。可以从 Java、JSON 或 JavaScript 教程重新开始。",
+      linkLabel: "回到首页",
+      linkText: "回到首页",
+    },
     search: {
       provider: 'local'
     },
@@ -66,7 +73,7 @@ function generateNav(name:string):VitePressSidebarOptions{
   includeRootIndexFile: true,
   manualSortFileNameByPriority: ["index.md"],
   includeEmptyFolder: true,
-  excludePattern: ["imgs", "readme", "guideline", "reference", "templates"],
+  excludePattern: ["imgs", "readme", "guideline", "reference", "templates", "*_hidden*"],
   }
 }
 export default defineConfig(withSidebar(viteConfig,

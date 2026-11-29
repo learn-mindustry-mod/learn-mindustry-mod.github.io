@@ -26,9 +26,6 @@ hero:
       - theme: alt
         text: 贴图
         link: /sprite/index
-      - theme: alt
-        text: Vibe
-        link: /vibe/A-index.md
       
 
 ---
